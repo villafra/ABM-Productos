@@ -1,0 +1,60 @@
+INFORME STARPOS - PANEL INDIVIDUAL
+Fecha: 2026-10-22 20:45:26
+Índice del panel: 14
+Ruta del panel: ROOT[0][1][0][0][1][1][1][1][14]
+
+OBJETO PRINCIPAL
+========================================================================================================================
+Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14]'
+
+ÁRBOL COMPLETO DEL PANEL
+========================================================================================================================
+PANEL[14] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14]' | Hijos=1
+    PANEL[14][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0]' | Hijos=3
+        PANEL[14][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0]' | Hijos=1
+            PANEL[14][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0]' | Hijos=1
+                PANEL[14][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0]' | Hijos=6
+                    PANEL[14][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][0]' | Hijos=1
+                        PANEL[14][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Góndolas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][0][0]' | Hijos=0
+                    PANEL[14][0][0][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][1]' | Hijos=6
+                        PANEL[14][0][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas de productos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][1][0]' | Hijos=0
+                        PANEL[14][0][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 2 x línea' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][1][1]' | Hijos=0
+                        PANEL[14][0][0][0][0][1][2] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 2 x línea con logo' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][1][2]' | Hijos=0
+                        PANEL[14][0][0][0][0][1][3] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 2 x línea con logo (Doble Alto)' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][1][3]' | Hijos=0
+                        PANEL[14][0][0][0][0][1][4] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas precios sin impuestos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][1][4]' | Hijos=0
+                        PANEL[14][0][0][0][0][1][5] | Clase=PushButton | Rol='push button' | Nombre='Carteles con y sin impuestos 6 x hoja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][1][5]' | Hijos=0
+                    PANEL[14][0][0][0][0][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][2]' | Hijos=1
+                        PANEL[14][0][0][0][0][2][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Carteles' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][2][0]' | Hijos=0
+                    PANEL[14][0][0][0][0][3] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][3]' | Hijos=6
+                        PANEL[14][0][0][0][0][3][0] | Clase=PushButton | Rol='push button' | Nombre='Carteles de productos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][3][0]' | Hijos=0
+                        PANEL[14][0][0][0][0][3][1] | Clase=PushButton | Rol='push button' | Nombre='Carteles de oferta 1 x hoja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][3][1]' | Hijos=0
+                        PANEL[14][0][0][0][0][3][2] | Clase=PushButton | Rol='push button' | Nombre='Carteles de oferta 2 x hoja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][3][2]' | Hijos=0
+                        PANEL[14][0][0][0][0][3][3] | Clase=PushButton | Rol='push button' | Nombre='Carteles de oferta 4 x hoja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][3][3]' | Hijos=0
+                        PANEL[14][0][0][0][0][3][4] | Clase=PushButton | Rol='push button' | Nombre='Carteles de oferta 6 x hoja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][3][4]' | Hijos=0
+                        PANEL[14][0][0][0][0][3][5] | Clase=PushButton | Rol='push button' | Nombre='Carteles por bulto 2 x hoja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][3][5]' | Hijos=0
+                    PANEL[14][0][0][0][0][4] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][4]' | Hijos=1
+                        PANEL[14][0][0][0][0][4][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Impresoras de etiquetas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][4][0]' | Hijos=0
+                    PANEL[14][0][0][0][0][5] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5]' | Hijos=13
+                        PANEL[14][0][0][0][0][5][0] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas de productos (Zebra)' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][0]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][1] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 50 x 30' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][1]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][2] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 50 x 30 2 bandas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][2]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][3] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 25 x 35 3 bandas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][3]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][4] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 29 x 20 2 bandas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][4]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][5] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 70 x 30 con precio' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][5]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][6] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 50 x 25 con precio' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][6]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][7] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 37 x 20' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][7]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][8] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 37 x 20 con precio' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][8]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][9] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 37 x 20 2 bandas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][9]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][10] | Clase=PushButton | Rol='push button' | Nombre='Etiq. 37 x 20 con precio 2 bandas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][10]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][11] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 20 x 13 3 bandas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][11]' | Hijos=0
+                        PANEL[14][0][0][0][0][5][12] | Clase=PushButton | Rol='push button' | Nombre='Etiquetas 90(45) x 12' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][0][0][0][5][12]' | Hijos=0
+        PANEL[14][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][1]' | Hijos=2
+            PANEL[14][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][1][0]' | Hijos=0
+            PANEL[14][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][1][1]' | Hijos=0
+        PANEL[14][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][2]' | Hijos=2
+            PANEL[14][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][2][0]' | Hijos=0
+            PANEL[14][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][14][0][2][1]' | Hijos=0
+
+========================================================================================================================
+Total de objetos únicos: 45
+Panel inspeccionado: 14

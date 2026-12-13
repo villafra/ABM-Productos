@@ -1,0 +1,374 @@
+INFORME STARPOS
+Fecha: 2026-10-22 20:30:39
+Índice del panel: 1
+Ruta: ROOT[0][1][0][0][1][1][1][1][1]
+Información: Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción=''
+====================================================================================================
+
+PANEL[1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=2
+    PANEL[1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=3
+        PANEL[1][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=9
+            PANEL[1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+            PANEL[1][0][0][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+            PANEL[1][0][0][2] | Clase=NodoAccesibilidad | Rol='filler' | Nombre='' | Descripción='' | Hijos=0
+            PANEL[1][0][0][3] | Clase=PushButton | Rol='push button' | Nombre='Actualizar' | Descripción='' | Hijos=0
+            PANEL[1][0][0][4] | Clase=NodoAccesibilidad | Rol='filler' | Nombre='' | Descripción='' | Hijos=0
+            PANEL[1][0][0][5] | Clase=PushButton | Rol='push button' | Nombre='Agregar Widget' | Descripción='' | Hijos=0
+            PANEL[1][0][0][6] | Clase=PushButton | Rol='push button' | Nombre='Modo edición' | Descripción='' | Hijos=0
+            PANEL[1][0][0][7] | Clase=NodoAccesibilidad | Rol='filler' | Nombre='' | Descripción='' | Hijos=0
+            PANEL[1][0][0][8] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+        PANEL[1][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+            PANEL[1][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                PANEL[1][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='text/html' | Hijos=3
+                        PANEL[1][0][1][0][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='text/html' | Hijos=0
+                        PANEL[1][0][1][0][0][0][1] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='text/html' | Hijos=0
+                        PANEL[1][0][1][0][0][0][2] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='text/html' | Hijos=0
+                PANEL[1][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                    PANEL[1][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                    PANEL[1][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                    PANEL[1][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                    PANEL[1][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+        PANEL[1][0][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=9
+            PANEL[1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Cambiar título y tamaño de fuente' | Hijos=0
+            PANEL[1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Encoger Horizontalmente' | Hijos=0
+            PANEL[1][0][2][2] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Expandir Horizontalmente' | Hijos=0
+            PANEL[1][0][2][3] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Encoger Verticalmente' | Hijos=0
+            PANEL[1][0][2][4] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Expandir Verticalmente' | Hijos=0
+            PANEL[1][0][2][5] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Mover hacia la izquierda' | Hijos=0
+            PANEL[1][0][2][6] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Mover hacia la derecha' | Hijos=0
+            PANEL[1][0][2][7] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Cambiar color de fondo y de letra' | Hijos=0
+            PANEL[1][0][2][8] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Eliminar Widget' | Hijos=0
+    PANEL[1][1] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+        PANEL[1][1][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+            PANEL[1][1][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=13
+                PANEL[1][1][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Comprobantes cancelados hoy' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][0][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='0' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][0][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][0][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][0][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][0][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][0][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][0][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][0][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][0][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][0][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][0][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][0][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][0][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][0][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][0][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][0][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][0][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Comprobantes emitidos hoy' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][1][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][1][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][1][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][1][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='0' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][1][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][1][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][1][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][1][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][1][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][1][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][1][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][1][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][1][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][1][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][1][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][1][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][1][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][1][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][1][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][1][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][1][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][2][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Cajas abiertas' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][2][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][2][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][2][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][2][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][2][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='1' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][2][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][2][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][2][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][2][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][2][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][2][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][2][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][2][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][2][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][2][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][2][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][2][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][2][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][2][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][2][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][2][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][2][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][3] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][3][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Rentabilidad del día' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][3][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][3][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][3][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][3][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][3][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='$ 0,00' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][3][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][3][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][3][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][3][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][3][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][3][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][3][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][3][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][3][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][3][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][3][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][3][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][3][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][3][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][3][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][3][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][3][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][4] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][4][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Total de ventas hoy' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][4][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][4][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][4][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][4][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][4][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='$ 0,00' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][4][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][4][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][4][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][4][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][4][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][4][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][4][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][4][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][4][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][4][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][4][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][4][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][4][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][4][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][4][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][4][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][4][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][5] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][5][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Recargos/Descuentos generales hoy' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][5][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][5][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][5][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][5][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=6
+                                        PANEL[1][1][0][0][5][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Recargos' | Descripción='' | Hijos=0
+                                        PANEL[1][1][0][0][5][0][0][0][0][0][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='0' | Descripción='' | Hijos=0
+                                        PANEL[1][1][0][0][5][0][0][0][0][0][2] | Clase=NodoAccesibilidad | Rol='label' | Nombre='$ 0,00' | Descripción='' | Hijos=0
+                                        PANEL[1][1][0][0][5][0][0][0][0][0][3] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Descuentos' | Descripción='' | Hijos=0
+                                        PANEL[1][1][0][0][5][0][0][0][0][0][4] | Clase=NodoAccesibilidad | Rol='label' | Nombre='0' | Descripción='' | Hijos=0
+                                        PANEL[1][1][0][0][5][0][0][0][0][0][5] | Clase=NodoAccesibilidad | Rol='label' | Nombre='$ 0,00' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][5][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][5][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][5][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][5][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][5][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][5][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][5][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][5][0][0][0][3][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=3
+                                        PANEL[1][1][0][0][5][0][0][0][3][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre=' ' | Descripción='' | Hijos=0
+                                        PANEL[1][1][0][0][5][0][0][0][3][0][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='  ' | Descripción='' | Hijos=0
+                                        PANEL[1][1][0][0][5][0][0][0][3][0][2] | Clase=NodoAccesibilidad | Rol='label' | Nombre='   ' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][5][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][5][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][5][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][5][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][5][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][5][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][5][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][5][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][5][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][5][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][6] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][6][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Ofertas de regla activas' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][6][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][6][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][6][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][6][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][6][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='0' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][6][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][6][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][6][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][6][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][6][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][6][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][6][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][6][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][6][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][6][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][6][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][6][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][6][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][6][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][6][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][6][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][6][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][7] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][7][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Aplicaciones de ofertas de regla' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][7][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][7][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][7][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][7][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][7][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][7][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][7][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][7][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][7][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][7][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][7][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][7][0][0][0][3][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=2
+                                        PANEL[1][1][0][0][7][0][0][0][3][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre=' ' | Descripción='' | Hijos=0
+                                        PANEL[1][1][0][0][7][0][0][0][3][0][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='  ' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][7][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][7][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][7][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][7][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][7][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][7][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][7][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][7][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][7][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][7][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][8] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][8][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Ofertas de precios activas' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][8][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][8][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][8][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][8][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][8][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='0' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][8][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][8][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][8][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][8][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][8][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][8][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][8][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][8][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][8][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][8][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][8][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][8][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][8][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][8][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][8][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][8][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][8][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][9] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][9][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Productos activos' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][9][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][9][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][9][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][9][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][9][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='5' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][9][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][9][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][9][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][9][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][9][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][9][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][9][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][9][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][9][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][9][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][9][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][9][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][9][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][9][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][9][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][9][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][9][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][10] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][10][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Productos modificados hoy' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][10][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][10][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][10][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][10][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][10][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='0' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][10][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][10][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][10][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][10][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][10][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][10][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][10][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][10][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][10][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][10][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][10][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][10][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][10][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][10][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][10][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][10][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][10][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][11] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][11][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Clientes activos' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][11][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][11][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][11][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][11][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][11][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='1' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][11][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][11][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][11][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][11][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][11][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][11][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][11][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][11][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][11][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][11][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][11][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][11][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][11][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][11][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][11][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][11][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][11][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                PANEL[1][1][0][0][12] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                    PANEL[1][1][0][0][12][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='Tamaño Base de Datos' | Descripción='' | Hijos=2
+                        PANEL[1][1][0][0][12][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][12][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=4
+                                PANEL[1][1][0][0][12][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][12][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Hijos=1
+                                        PANEL[1][1][0][0][12][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='18 MB' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][12][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][12][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][12][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][12][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][12][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][12][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][12][0][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=0
+                        PANEL[1][1][0][0][12][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=1
+                            PANEL[1][1][0][0][12][0][1][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Hijos=3
+                                PANEL[1][1][0][0][12][0][1][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Hijos=1
+                                    PANEL[1][1][0][0][12][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][12][0][1][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][12][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][12][0][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                PANEL[1][1][0][0][12][0][1][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+                                    PANEL[1][1][0][0][12][0][1][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+                                    PANEL[1][1][0][0][12][0][1][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+        PANEL[1][1][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+            PANEL[1][1][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+            PANEL[1][1][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+        PANEL[1][1][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Hijos=2
+            PANEL[1][1][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0
+            PANEL[1][1][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Hijos=0

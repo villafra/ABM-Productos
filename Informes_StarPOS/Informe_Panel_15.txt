@@ -1,0 +1,21 @@
+INFORME STARPOS - PANEL INDIVIDUAL
+Fecha: 2026-10-22 20:45:26
+Índice del panel: 15
+Ruta del panel: ROOT[0][1][0][0][1][1][1][1][15]
+
+OBJETO PRINCIPAL
+========================================================================================================================
+Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][15]'
+
+ÁRBOL COMPLETO DEL PANEL
+========================================================================================================================
+PANEL[15] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][15]' | Hijos=5
+    PANEL[15][0] | Clase=NodoAccesibilidad | Rol='icon' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][15][0]' | Hijos=0
+    PANEL[15][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='https://starpos.com.ar/disclaimer' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][15][1]' | Hijos=0
+    PANEL[15][2] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Términos y condiciones:\nFecha de aceptación: \n16/10/2026\nMail ingresado: \nvillafra007@gmail.com' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][15][2]' | Hijos=0
+    PANEL[15][3] | Clase=PushButton | Rol='push button' | Nombre='Copiar' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][15][3]' | Hijos=0
+    PANEL[15][4] | Clase=NodoAccesibilidad | Rol='label' | Nombre='StarPOS 1.7.0  \nTipo: \nStarPOS Market\nCompilación: \n015\nDirectorio de instalación: \nC:\\Star POS Market\nSistema Operativo: \nWindows 11\nVersión de Java: \n1.8.0_421 (x64)\nMotor PostgreSQL: \n16.3\nLicenciado a: \nSIN LICENCIA' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][15][4]' | Hijos=0
+
+========================================================================================================================
+Total de objetos únicos: 6
+Panel inspeccionado: 15

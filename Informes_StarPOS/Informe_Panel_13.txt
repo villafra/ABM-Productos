@@ -1,0 +1,226 @@
+INFORME STARPOS - PANEL INDIVIDUAL
+Fecha: 2026-10-22 20:45:26
+Índice del panel: 13
+Ruta del panel: ROOT[0][1][0][0][1][1][1][1][13]
+
+OBJETO PRINCIPAL
+========================================================================================================================
+Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13]'
+
+ÁRBOL COMPLETO DEL PANEL
+========================================================================================================================
+PANEL[13] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13]' | Hijos=2
+    PANEL[13][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0]' | Hijos=4
+        PANEL[13][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0]' | Hijos=3
+            PANEL[13][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][0]' | Hijos=5
+                PANEL[13][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][0][0]' | Hijos=0
+                PANEL[13][0][0][0][1] | Clase=PushButton | Rol='push button' | Nombre='Comprobante' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][0][1]' | Hijos=0
+                PANEL[13][0][0][0][2] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][0][2]' | Hijos=0
+                PANEL[13][0][0][0][3] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Lista de clientes' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][0][3]' | Hijos=0
+                PANEL[13][0][0][0][4] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Dividir comprobante' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][0][4]' | Hijos=0
+            PANEL[13][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][1]' | Hijos=1
+                PANEL[13][0][0][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][1][0]' | Hijos=2
+                    PANEL[13][0][0][1][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][1][0][0]' | Hijos=1
+                        PANEL[13][0][0][1][0][0][0] | Clase=PushButton | Rol='push button' | Nombre='Balanza' | Descripción='Balanza' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][1][0][0][0]' | Hijos=0
+                    PANEL[13][0][0][1][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][1][0][1]' | Hijos=1
+                        PANEL[13][0][0][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Mostrar ayuda' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][1][0][1][0]' | Hijos=0
+            PANEL[13][0][0][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][2]' | Hijos=1
+                PANEL[13][0][0][2][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][2][0]' | Hijos=2
+                    PANEL[13][0][0][2][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][2][0][0]' | Hijos=2
+                        PANEL[13][0][0][2][0][0][0] | Clase=PushButton | Rol='push button' | Nombre='Borrar' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][2][0][0][0]' | Hijos=0
+                        PANEL[13][0][0][2][0][0][1] | Clase=PushButton | Rol='push button' | Nombre='Cancelar' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][2][0][0][1]' | Hijos=0
+                    PANEL[13][0][0][2][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][2][0][1]' | Hijos=1
+                        PANEL[13][0][0][2][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='Cancelar' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][0][2][0][1][0]' | Hijos=0
+        PANEL[13][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1]' | Hijos=3
+            PANEL[13][0][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][0]' | Hijos=5
+                PANEL[13][0][1][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Usuario' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][0][0]' | Hijos=0
+                PANEL[13][0][1][0][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][0][1]' | Hijos=0
+                PANEL[13][0][1][0][2] | Clase=NodoAccesibilidad | Rol='separator' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][0][2]' | Hijos=0
+                PANEL[13][0][1][0][3] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Lista' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][0][3]' | Hijos=0
+                PANEL[13][0][1][0][4] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][0][4]' | Hijos=0
+            PANEL[13][0][1][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1]' | Hijos=10
+                PANEL[13][0][1][1][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][0]' | Hijos=0
+                PANEL[13][0][1][1][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Total' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][1]' | Hijos=0
+                PANEL[13][0][1][1][2] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][2]' | Hijos=0
+                PANEL[13][0][1][1][3] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][3]' | Hijos=0
+                PANEL[13][0][1][1][4] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Impuestos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][4]' | Hijos=0
+                PANEL[13][0][1][1][5] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Subtotal' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][5]' | Hijos=0
+                PANEL[13][0][1][1][6] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Unidades' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][6]' | Hijos=0
+                PANEL[13][0][1][1][7] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][7]' | Hijos=0
+                PANEL[13][0][1][1][8] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Cambio' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][8]' | Hijos=0
+                PANEL[13][0][1][1][9] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][1][9]' | Hijos=0
+            PANEL[13][0][1][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2]' | Hijos=1
+                PANEL[13][0][1][2][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0]' | Hijos=1
+                    PANEL[13][0][1][2][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0]' | Hijos=4
+                        PANEL[13][0][1][2][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][0]' | Hijos=1
+                            PANEL[13][0][1][2][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][0][0]' | Hijos=0
+                        PANEL[13][0][1][2][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][1]' | Hijos=2
+                            PANEL[13][0][1][2][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][1][0]' | Hijos=0
+                            PANEL[13][0][1][2][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][1][1]' | Hijos=0
+                        PANEL[13][0][1][2][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][2]' | Hijos=2
+                            PANEL[13][0][1][2][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][2][0]' | Hijos=0
+                            PANEL[13][0][1][2][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][2][1]' | Hijos=0
+                        PANEL[13][0][1][2][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][3]' | Hijos=1
+                            PANEL[13][0][1][2][0][0][3][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][3][0]' | Hijos=4
+                                PANEL[13][0][1][2][0][0][3][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='CÓDIGO' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][3][0][0]' | Hijos=0
+                                PANEL[13][0][1][2][0][0][3][0][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='DESCRIPCIÓN' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][3][0][1]' | Hijos=0
+                                PANEL[13][0][1][2][0][0][3][0][2] | Clase=NodoAccesibilidad | Rol='label' | Nombre='CANTIDAD' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][3][0][2]' | Hijos=0
+                                PANEL[13][0][1][2][0][0][3][0][3] | Clase=NodoAccesibilidad | Rol='label' | Nombre='IMPORTE' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][1][2][0][0][3][0][3]' | Hijos=0
+        PANEL[13][0][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2]' | Hijos=3
+            PANEL[13][0][2][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0]' | Hijos=6
+                PANEL[13][0][2][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0]' | Hijos=2
+                    PANEL[13][0][2][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][0]' | Hijos=1
+                        PANEL[13][0][2][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][0][0]' | Hijos=6
+                            PANEL[13][0][2][0][0][0][0][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Subir' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][0][0][0]' | Hijos=0
+                            PANEL[13][0][2][0][0][0][0][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Bajar' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][0][0][1]' | Hijos=0
+                            PANEL[13][0][2][0][0][0][0][2] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Eliminar línea' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][0][0][2]' | Hijos=0
+                            PANEL[13][0][2][0][0][0][0][3] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Lista de productos' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][0][0][3]' | Hijos=0
+                            PANEL[13][0][2][0][0][0][0][4] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Editar línea' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][0][0][4]' | Hijos=0
+                            PANEL[13][0][2][0][0][0][0][5] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Atributo de producto' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][0][0][5]' | Hijos=0
+                    PANEL[13][0][2][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1]' | Hijos=4
+                        PANEL[13][0][2][0][0][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][0]' | Hijos=1
+                            PANEL[13][0][2][0][0][1][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][0][0]' | Hijos=1
+                                PANEL[13][0][2][0][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][0][0][0]' | Hijos=0
+                        PANEL[13][0][2][0][0][1][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][1]' | Hijos=1
+                            PANEL[13][0][2][0][0][1][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][1][0]' | Hijos=2
+                                PANEL[13][0][2][0][0][1][1][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][1][0][0]' | Hijos=0
+                                PANEL[13][0][2][0][0][1][1][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][1][0][1]' | Hijos=2
+                                    PANEL[13][0][2][0][0][1][1][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='Ingreso val.' | Descripción='Ingreso de valores' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][1][0][1][0]' | Hijos=0
+                                    PANEL[13][0][2][0][0][1][1][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='Retiro val.' | Descripción='Retiro de valores' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][1][0][1][1]' | Hijos=0
+                        PANEL[13][0][2][0][0][1][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][2]' | Hijos=1
+                            PANEL[13][0][2][0][0][1][2][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][2][0]' | Hijos=1
+                                PANEL[13][0][2][0][0][1][2][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][2][0][0]' | Hijos=0
+                        PANEL[13][0][2][0][0][1][3] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3]' | Hijos=16
+                            PANEL[13][0][2][0][0][1][3][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][0]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][1]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][2] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][2]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][3] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][3]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][4] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][4]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][5] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][5]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][6] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][6]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][7] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][7]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][8] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][8]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][9] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][9]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][10] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][10]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][11] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][11]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][12] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][12]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][13] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][13]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][14] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][14]' | Hijos=0
+                            PANEL[13][0][2][0][0][1][3][15] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][0][1][3][15]' | Hijos=0
+                PANEL[13][0][2][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][1]' | Hijos=5
+                    PANEL[13][0][2][0][1][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][1][0]' | Hijos=0
+                    PANEL[13][0][2][0][1][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][1][1]' | Hijos=0
+                    PANEL[13][0][2][0][1][2] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][1][2]' | Hijos=0
+                    PANEL[13][0][2][0][1][3] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][1][3]' | Hijos=0
+                    PANEL[13][0][2][0][1][4] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][1][4]' | Hijos=1
+                        PANEL[13][0][2][0][1][4][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='VENTA DE PRODUCTO' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][1][4][0]' | Hijos=0
+                PANEL[13][0][2][0][2] | Clase=NodoAccesibilidad | Rol='text' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][2]' | Hijos=0
+                PANEL[13][0][2][0][3] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][3]' | Hijos=1
+                    PANEL[13][0][2][0][3][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][3][0]' | Hijos=1
+                        PANEL[13][0][2][0][3][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][3][0][0]' | Hijos=0
+                PANEL[13][0][2][0][4] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][4]' | Hijos=1
+                    PANEL[13][0][2][0][4][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][4][0]' | Hijos=1
+                        PANEL[13][0][2][0][4][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][4][0][0]' | Hijos=0
+                PANEL[13][0][2][0][5] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][5]' | Hijos=1
+                    PANEL[13][0][2][0][5][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][5][0]' | Hijos=1
+                        PANEL[13][0][2][0][5][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][0][5][0][0]' | Hijos=0
+            PANEL[13][0][2][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][1]' | Hijos=0
+            PANEL[13][0][2][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2]' | Hijos=1
+                PANEL[13][0][2][2][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0]' | Hijos=2
+                    PANEL[13][0][2][2][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][0]' | Hijos=3
+                        PANEL[13][0][2][2][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][0][0]' | Hijos=1
+                            PANEL[13][0][2][2][0][0][0][0] | Clase=NodoAccesibilidad | Rol='icon' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][0][0][0]' | Hijos=0
+                        PANEL[13][0][2][2][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][0][1]' | Hijos=2
+                            PANEL[13][0][2][2][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][0][1][0]' | Hijos=0
+                            PANEL[13][0][2][2][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][0][1][1]' | Hijos=0
+                        PANEL[13][0][2][2][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][0][2]' | Hijos=2
+                            PANEL[13][0][2][2][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][0][2][0]' | Hijos=0
+                            PANEL[13][0][2][2][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][0][2][1]' | Hijos=0
+                    PANEL[13][0][2][2][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][1]' | Hijos=1
+                        PANEL[13][0][2][2][0][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][1][0]' | Hijos=3
+                            PANEL[13][0][2][2][0][1][0][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][1][0][0]' | Hijos=0
+                            PANEL[13][0][2][2][0][1][0][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='100%' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][1][0][1]' | Hijos=0
+                            PANEL[13][0][2][2][0][1][0][2] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][2][2][0][1][0][2]' | Hijos=0
+        PANEL[13][0][3] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3]' | Hijos=1
+            PANEL[13][0][3][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0]' | Hijos=2
+                PANEL[13][0][3][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0]' | Hijos=1
+                    PANEL[13][0][3][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0]' | Hijos=2
+                        PANEL[13][0][3][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][0]' | Hijos=1
+                            PANEL[13][0][3][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][0][0]' | Hijos=3
+                                PANEL[13][0][3][0][0][0][0][0][0] | Clase=PushButton | Rol='push button' | Nombre='Devolver uno' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][0][0][0]' | Hijos=0
+                                PANEL[13][0][3][0][0][0][0][0][1] | Clase=PushButton | Rol='push button' | Nombre='Devolver línea' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][0][0][1]' | Hijos=0
+                                PANEL[13][0][3][0][0][0][0][0][2] | Clase=PushButton | Rol='push button' | Nombre='Devolver todo' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][0][0][2]' | Hijos=0
+                        PANEL[13][0][3][0][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1]' | Hijos=1
+                            PANEL[13][0][3][0][0][0][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0]' | Hijos=1
+                                PANEL[13][0][3][0][0][0][1][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0]' | Hijos=4
+                                    PANEL[13][0][3][0][0][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][0]' | Hijos=1
+                                        PANEL[13][0][3][0][0][0][1][0][0][0][0] | Clase=NodoAccesibilidad | Rol='table' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][0][0]' | Hijos=0
+                                    PANEL[13][0][3][0][0][0][1][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][1]' | Hijos=2
+                                        PANEL[13][0][3][0][0][0][1][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][1][0]' | Hijos=0
+                                        PANEL[13][0][3][0][0][0][1][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][1][1]' | Hijos=0
+                                    PANEL[13][0][3][0][0][0][1][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][2]' | Hijos=2
+                                        PANEL[13][0][3][0][0][0][1][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][2][0]' | Hijos=0
+                                        PANEL[13][0][3][0][0][0][1][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][2][1]' | Hijos=0
+                                    PANEL[13][0][3][0][0][0][1][0][0][3] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][3]' | Hijos=1
+                                        PANEL[13][0][3][0][0][0][1][0][0][3][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][3][0]' | Hijos=4
+                                            PANEL[13][0][3][0][0][0][1][0][0][3][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='CÓDIGO' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][3][0][0]' | Hijos=0
+                                            PANEL[13][0][3][0][0][0][1][0][0][3][0][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='DESCRIPCIÓN' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][3][0][1]' | Hijos=0
+                                            PANEL[13][0][3][0][0][0][1][0][0][3][0][2] | Clase=NodoAccesibilidad | Rol='label' | Nombre='CANTIDAD' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][3][0][2]' | Hijos=0
+                                            PANEL[13][0][3][0][0][0][1][0][0][3][0][3] | Clase=NodoAccesibilidad | Rol='label' | Nombre='IMPORTE' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][0][0][1][0][0][3][0][3]' | Hijos=0
+                PANEL[13][0][3][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1]' | Hijos=2
+                    PANEL[13][0][3][0][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0]' | Hijos=2
+                        PANEL[13][0][3][0][1][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0]' | Hijos=1
+                            PANEL[13][0][3][0][1][0][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0][0]' | Hijos=3
+                                PANEL[13][0][3][0][1][0][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0][0][0]' | Hijos=1
+                                    PANEL[13][0][3][0][1][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='list' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0][0][0][0]' | Hijos=0
+                                PANEL[13][0][3][0][1][0][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0][0][1]' | Hijos=2
+                                    PANEL[13][0][3][0][1][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0][0][1][0]' | Hijos=0
+                                    PANEL[13][0][3][0][1][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0][0][1][1]' | Hijos=0
+                                PANEL[13][0][3][0][1][0][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0][0][2]' | Hijos=2
+                                    PANEL[13][0][3][0][1][0][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0][0][2][0]' | Hijos=0
+                                    PANEL[13][0][3][0][1][0][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][0][0][2][1]' | Hijos=0
+                        PANEL[13][0][3][0][1][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][1]' | Hijos=2
+                            PANEL[13][0][3][0][1][0][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][1][0]' | Hijos=1
+                                PANEL[13][0][3][0][1][0][1][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][1][0][0]' | Hijos=0
+                            PANEL[13][0][3][0][1][0][1][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][1][1]' | Hijos=1
+                                PANEL[13][0][3][0][1][0][1][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][1][1][0]' | Hijos=1
+                                    PANEL[13][0][3][0][1][0][1][1][0][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][0][1][1][0][0]' | Hijos=0
+                    PANEL[13][0][3][0][1][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][0][3][0][1][1]' | Hijos=0
+    PANEL[13][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1]' | Hijos=3
+        PANEL[13][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0]' | Hijos=2
+            PANEL[13][1][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][0]' | Hijos=8
+                PANEL[13][1][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][0][0]' | Hijos=0
+                PANEL[13][1][0][0][1] | Clase=PushButton | Rol='push button' | Nombre='Buscar' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][0][1]' | Hijos=0
+                PANEL[13][1][0][0][2] | Clase=PushButton | Rol='push button' | Nombre='Editar' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][0][2]' | Hijos=0
+                PANEL[13][1][0][0][3] | Clase=PushButton | Rol='push button' | Nombre='Devolver' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][0][3]' | Hijos=0
+                PANEL[13][1][0][0][4] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][0][4]' | Hijos=0
+                PANEL[13][1][0][0][5] | Clase=PushButton | Rol='push button' | Nombre='Fiscal' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][0][5]' | Hijos=0
+                PANEL[13][1][0][0][6] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][0][6]' | Hijos=0
+                PANEL[13][1][0][0][7] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='Borrar' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][0][7]' | Hijos=0
+            PANEL[13][1][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][0][1]' | Hijos=0
+        PANEL[13][1][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1]' | Hijos=1
+            PANEL[13][1][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0]' | Hijos=1
+                PANEL[13][1][1][0][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0][0]' | Hijos=3
+                    PANEL[13][1][1][0][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0][0][0]' | Hijos=1
+                        PANEL[13][1][1][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0][0][0][0]' | Hijos=0
+                    PANEL[13][1][1][0][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0][0][1]' | Hijos=2
+                        PANEL[13][1][1][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0][0][1][0]' | Hijos=0
+                        PANEL[13][1][1][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0][0][1][1]' | Hijos=0
+                    PANEL[13][1][1][0][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0][0][2]' | Hijos=2
+                        PANEL[13][1][1][0][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0][0][2][0]' | Hijos=0
+                        PANEL[13][1][1][0][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][1][0][0][2][1]' | Hijos=0
+        PANEL[13][1][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2]' | Hijos=2
+            PANEL[13][1][2][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][0]' | Hijos=1
+                PANEL[13][1][2][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][0][0]' | Hijos=2
+                    PANEL[13][1][2][0][0][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][0][0][0]' | Hijos=0
+                    PANEL[13][1][2][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][0][0][1]' | Hijos=2
+                        PANEL[13][1][2][0][0][1][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][0][0][1][0]' | Hijos=1
+                            PANEL[13][1][2][0][0][1][0][0] | Clase=PushButton | Rol='push button' | Nombre='0' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][0][0][1][0][0]' | Hijos=0
+                        PANEL[13][1][2][0][0][1][1] | Clase=NodoAccesibilidad | Rol='label' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][0][0][1][1]' | Hijos=0
+            PANEL[13][1][2][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][1]' | Hijos=2
+                PANEL[13][1][2][1][0] | Clase=NodoAccesibilidad | Rol='radio button' | Nombre='Ventas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][1][0]' | Hijos=0
+                PANEL[13][1][2][1][1] | Clase=NodoAccesibilidad | Rol='radio button' | Nombre='Devoluciones' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][13][1][2][1][1]' | Hijos=0
+
+========================================================================================================================
+Total de objetos únicos: 211
+Panel inspeccionado: 13

@@ -1,0 +1,6 @@
+2026-10-18 17:45:44,463 [Thread-1 (iniciar_puente)] {jab_wrapper.py:117} [DEBUG] Loading WindowsAccessBridge
+2026-10-18 17:45:44,463 [Thread-1 (iniciar_puente)] {jab_wrapper.py:126} [DEBUG] WindowsAccessBridge loaded succesfully
+2026-10-18 17:45:44,487 [MainThread] {jab_wrapper.py:506} [DEBUG] found java window=StarPOS - 1.7.0
+2026-10-18 17:45:44,487 [MainThread] {jab_wrapper.py:509} [DEBUG] found matching window=StarPOS - 1.7.0
+2026-10-18 17:45:44,497 [MainThread] {jab_wrapper.py:565} [INFO] Found Java window text=StarPOS - 1.7.0, hwnd=263034 vmID=c_long(328892) context=<JavaObject object at 0x000002CC52AED7C0>
+

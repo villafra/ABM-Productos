@@ -1,0 +1,12 @@
+DIAGNÓSTICO STARPOS - CADENA DE PADRES
+Fecha: 2026-10-22 20:42:16
+
+Nivel 0 | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1]' | Hijos=16
+Nivel 1 | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1]' | Hijos=2
+Nivel 2 | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1]' | Hijos=2
+Nivel 3 | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1]' | Hijos=2
+Nivel 4 | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0]' | Hijos=3
+Nivel 5 | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0]' | Hijos=1
+Nivel 6 | Clase=NodoAccesibilidad | Rol='layered pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1]' | Hijos=1
+Nivel 7 | Clase=NodoAccesibilidad | Rol='root pane' | Nombre='' | Descripción='' | Ruta='ROOT[0]' | Hijos=2
+Nivel 8 | Clase=objStarPosMenu | Rol='frame' | Nombre='StarPOS - 1.7.0' | Descripción='' | Ruta='ROOT' | Hijos=1

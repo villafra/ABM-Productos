@@ -1,0 +1,9 @@
+Failed to enumerate window=1116818 error=exception: access violation writing 0x0000000000000000
+Found Java window text=StarPOS - 1.7.0, hwnd=3212956 vmID=c_long(396430) context=<JavaObject object at 0x000001FBE1CB6120>
+
+Failed to enumerate window=197076 error=exception: access violation writing 0x0000000000000000
+Found Java window text=StarPOS - 1.7.0, hwnd=263034 vmID=c_long(328892) context=<JavaObject object at 0x000001B0DA4F6120>
+
+Failed to enumerate window=1247056 error=exception: access violation writing 0x0000000000000000
+Found Java window text=StarPOS - 1.7.0, hwnd=263034 vmID=c_long(328892) context=<JavaObject object at 0x00000194C2246120>
+

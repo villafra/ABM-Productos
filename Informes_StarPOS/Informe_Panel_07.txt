@@ -1,0 +1,67 @@
+INFORME STARPOS - PANEL INDIVIDUAL
+Fecha: 2026-10-22 20:45:26
+Índice del panel: 7
+Ruta del panel: ROOT[0][1][0][0][1][1][1][1][7]
+
+OBJETO PRINCIPAL
+========================================================================================================================
+Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7]'
+
+ÁRBOL COMPLETO DEL PANEL
+========================================================================================================================
+PANEL[7] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7]' | Hijos=1
+    PANEL[7][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0]' | Hijos=3
+        PANEL[7][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0]' | Hijos=1
+            PANEL[7][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0]' | Hijos=1
+                PANEL[7][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0]' | Hijos=4
+                    PANEL[7][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][0]' | Hijos=1
+                        PANEL[7][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Informes' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][0][0]' | Hijos=0
+                    PANEL[7][0][0][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1]' | Hijos=11
+                        PANEL[7][0][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='Cajas por vendedor' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][0]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='Ventas agrupadas por productos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][1]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][2] | Clase=PushButton | Rol='push button' | Nombre='Gráfico de ventas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][2]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][3] | Clase=PushButton | Rol='push button' | Nombre='Gráfico ventas por productos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][3]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][4] | Clase=PushButton | Rol='push button' | Nombre='IVA ventas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][4]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][5] | Clase=PushButton | Rol='push button' | Nombre='IVA ventas agrupado' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][5]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][6] | Clase=PushButton | Rol='push button' | Nombre='IVA Ventas por Alícuota' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][6]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][7] | Clase=PushButton | Rol='push button' | Nombre='Cierres de caja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][7]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][8] | Clase=PushButton | Rol='push button' | Nombre='Ventas por categorías' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][8]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][9] | Clase=PushButton | Rol='push button' | Nombre='IVA ventas por categorías' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][9]' | Hijos=0
+                        PANEL[7][0][0][0][0][1][10] | Clase=PushButton | Rol='push button' | Nombre='Ventas CAEA' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][1][10]' | Hijos=0
+                    PANEL[7][0][0][0][0][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][2]' | Hijos=1
+                        PANEL[7][0][0][0][0][2][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Informes consolidados' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][2][0]' | Hijos=0
+                    PANEL[7][0][0][0][0][3] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3]' | Hijos=24
+                        PANEL[7][0][0][0][0][3][0] | Clase=PushButton | Rol='push button' | Nombre='Cajas por vendedor' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][0]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][1] | Clase=PushButton | Rol='push button' | Nombre='Ventas por vendedor detallado' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][1]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][2] | Clase=PushButton | Rol='push button' | Nombre='Ventas agrupadas por productos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][2]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][3] | Clase=PushButton | Rol='push button' | Nombre='Gráfico de ventas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][3]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][4] | Clase=PushButton | Rol='push button' | Nombre='Gráfico ventas por productos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][4]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][5] | Clase=PushButton | Rol='push button' | Nombre='Ventas por comprobantes' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][5]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][6] | Clase=PushButton | Rol='push button' | Nombre='Ventas de productos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][6]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][7] | Clase=PushButton | Rol='push button' | Nombre='Cierres de caja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][7]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][8] | Clase=PushButton | Rol='push button' | Nombre='IVA ventas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][8]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][9] | Clase=PushButton | Rol='push button' | Nombre='IVA ventas agrupado' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][9]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][10] | Clase=PushButton | Rol='push button' | Nombre='IVA Ventas por Alícuota' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][10]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][11] | Clase=PushButton | Rol='push button' | Nombre='Ventas por categorías' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][11]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][12] | Clase=PushButton | Rol='push button' | Nombre='Ventas por vendedor' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][12]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][13] | Clase=PushButton | Rol='push button' | Nombre='Remitos consolidados' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][13]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][14] | Clase=PushButton | Rol='push button' | Nombre='Rentabilidad de ventas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][14]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][15] | Clase=PushButton | Rol='push button' | Nombre='Ventas por franquicias por categoría' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][15]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][16] | Clase=PushButton | Rol='push button' | Nombre='IVA por franquicias' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][16]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][17] | Clase=PushButton | Rol='push button' | Nombre='Estadístico de ventas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][17]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][18] | Clase=PushButton | Rol='push button' | Nombre='Detalle de recargos y descuentos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][18]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][19] | Clase=PushButton | Rol='push button' | Nombre='Comprobantes anulados / faltantes' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][19]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][20] | Clase=PushButton | Rol='push button' | Nombre='Comprobantes por medios de cobro' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][20]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][21] | Clase=PushButton | Rol='push button' | Nombre='IVA ventas por categorías' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][21]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][22] | Clase=PushButton | Rol='push button' | Nombre='Ventas de productos / lista de precios' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][22]' | Hijos=0
+                        PANEL[7][0][0][0][0][3][23] | Clase=PushButton | Rol='push button' | Nombre='Productos sin movimientos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][0][0][0][3][23]' | Hijos=0
+        PANEL[7][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][1]' | Hijos=2
+            PANEL[7][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][1][0]' | Hijos=0
+            PANEL[7][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][1][1]' | Hijos=0
+        PANEL[7][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][2]' | Hijos=2
+            PANEL[7][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][2][0]' | Hijos=0
+            PANEL[7][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][7][0][2][1]' | Hijos=0
+
+========================================================================================================================
+Total de objetos únicos: 52
+Panel inspeccionado: 7

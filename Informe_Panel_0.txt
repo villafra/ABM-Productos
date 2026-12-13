@@ -1,0 +1,8 @@
+INFORME STARPOS
+Fecha: 2026-10-22 20:26:07
+Índice del panel: 0
+Ruta: ROOT[0][1][0][0][1][1][1][1][0]
+Información: Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción=''
+====================================================================================================
+
+PANEL[0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Hijos=0

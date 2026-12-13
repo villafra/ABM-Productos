@@ -1,0 +1,46 @@
+INFORME STARPOS - PANEL INDIVIDUAL
+Fecha: 2026-10-22 20:45:26
+Índice del panel: 3
+Ruta del panel: ROOT[0][1][0][0][1][1][1][1][3]
+
+OBJETO PRINCIPAL
+========================================================================================================================
+Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3]'
+
+ÁRBOL COMPLETO DEL PANEL
+========================================================================================================================
+PANEL[3] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3]' | Hijos=1
+    PANEL[3][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0]' | Hijos=3
+        PANEL[3][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0]' | Hijos=1
+            PANEL[3][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0]' | Hijos=1
+                PANEL[3][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0]' | Hijos=8
+                    PANEL[3][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][0]' | Hijos=1
+                        PANEL[3][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Mantenimiento' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][0][0]' | Hijos=0
+                    PANEL[3][0][0][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][1]' | Hijos=3
+                        PANEL[3][0][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='Control de caja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][1][0]' | Hijos=0
+                        PANEL[3][0][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='Cierres Z centralizados' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][1][1]' | Hijos=0
+                        PANEL[3][0][0][0][0][1][2] | Clase=PushButton | Rol='push button' | Nombre='Descarga de Reportes' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][1][2]' | Hijos=0
+                    PANEL[3][0][0][0][0][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][2]' | Hijos=1
+                        PANEL[3][0][0][0][0][2][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Informes' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][2][0]' | Hijos=0
+                    PANEL[3][0][0][0][0][3] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][3]' | Hijos=1
+                        PANEL[3][0][0][0][0][3][0] | Clase=PushButton | Rol='push button' | Nombre='Informe control de cajas cerradas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][3][0]' | Hijos=0
+                    PANEL[3][0][0][0][0][4] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][4]' | Hijos=1
+                        PANEL[3][0][0][0][0][4][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Funciones' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][4][0]' | Hijos=0
+                    PANEL[3][0][0][0][0][5] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][5]' | Hijos=2
+                        PANEL[3][0][0][0][0][5][0] | Clase=PushButton | Rol='push button' | Nombre='Declaración de caja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][5][0]' | Hijos=0
+                        PANEL[3][0][0][0][0][5][1] | Clase=PushButton | Rol='push button' | Nombre='Reimpresión cierre' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][5][1]' | Hijos=0
+                    PANEL[3][0][0][0][0][6] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][6]' | Hijos=1
+                        PANEL[3][0][0][0][0][6][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Cierres de caja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][6][0]' | Hijos=0
+                    PANEL[3][0][0][0][0][7] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][7]' | Hijos=2
+                        PANEL[3][0][0][0][0][7][0] | Clase=PushButton | Rol='push button' | Nombre='Cierre X' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][7][0]' | Hijos=0
+                        PANEL[3][0][0][0][0][7][1] | Clase=PushButton | Rol='push button' | Nombre='Cierre de caja' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][0][0][0][7][1]' | Hijos=0
+        PANEL[3][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][1]' | Hijos=2
+            PANEL[3][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][1][0]' | Hijos=0
+            PANEL[3][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][1][1]' | Hijos=0
+        PANEL[3][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][2]' | Hijos=2
+            PANEL[3][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][2][0]' | Hijos=0
+            PANEL[3][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][3][0][2][1]' | Hijos=0
+
+========================================================================================================================
+Total de objetos únicos: 31
+Panel inspeccionado: 3

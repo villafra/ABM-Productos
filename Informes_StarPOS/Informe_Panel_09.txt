@@ -1,0 +1,43 @@
+INFORME STARPOS - PANEL INDIVIDUAL
+Fecha: 2026-10-22 20:45:26
+Índice del panel: 9
+Ruta del panel: ROOT[0][1][0][0][1][1][1][1][9]
+
+OBJETO PRINCIPAL
+========================================================================================================================
+Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9]'
+
+ÁRBOL COMPLETO DEL PANEL
+========================================================================================================================
+PANEL[9] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9]' | Hijos=1
+    PANEL[9][0] | Clase=NodoAccesibilidad | Rol='scroll pane' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0]' | Hijos=3
+        PANEL[9][0][0] | Clase=NodoAccesibilidad | Rol='viewport' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0]' | Hijos=1
+            PANEL[9][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0]' | Hijos=1
+                PANEL[9][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0]' | Hijos=8
+                    PANEL[9][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][0]' | Hijos=1
+                        PANEL[9][0][0][0][0][0][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Novedades' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][0][0]' | Hijos=0
+                    PANEL[9][0][0][0][0][1] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][1]' | Hijos=2
+                        PANEL[9][0][0][0][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='Transmisión POS' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][1][0]' | Hijos=0
+                        PANEL[9][0][0][0][0][1][1] | Clase=PushButton | Rol='push button' | Nombre="Log's de Transmisiones" | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][1][1]' | Hijos=0
+                    PANEL[9][0][0][0][0][2] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][2]' | Hijos=1
+                        PANEL[9][0][0][0][0][2][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Balanzas / Otros dispositivos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][2][0]' | Hijos=0
+                    PANEL[9][0][0][0][0][3] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][3]' | Hijos=1
+                        PANEL[9][0][0][0][0][3][0] | Clase=PushButton | Rol='push button' | Nombre='Transmisión balanza' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][3][0]' | Hijos=0
+                    PANEL[9][0][0][0][0][4] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][4]' | Hijos=1
+                        PANEL[9][0][0][0][0][4][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Importación / Exportación' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][4][0]' | Hijos=0
+                    PANEL[9][0][0][0][0][5] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][5]' | Hijos=1
+                        PANEL[9][0][0][0][0][5][0] | Clase=PushButton | Rol='push button' | Nombre='Importar / Exportar datos' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][5][0]' | Hijos=0
+                    PANEL[9][0][0][0][0][6] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][6]' | Hijos=1
+                        PANEL[9][0][0][0][0][6][0] | Clase=NodoAccesibilidad | Rol='label' | Nombre='Ventas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][6][0]' | Hijos=0
+                    PANEL[9][0][0][0][0][7] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][7]' | Hijos=1
+                        PANEL[9][0][0][0][0][7][0] | Clase=PushButton | Rol='push button' | Nombre='Transmisión ventas' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][0][0][0][7][0]' | Hijos=0
+        PANEL[9][0][1] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][1]' | Hijos=2
+            PANEL[9][0][1][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][1][0]' | Hijos=0
+            PANEL[9][0][1][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][1][1]' | Hijos=0
+        PANEL[9][0][2] | Clase=NodoAccesibilidad | Rol='scroll bar' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][2]' | Hijos=2
+            PANEL[9][0][2][0] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][2][0]' | Hijos=0
+            PANEL[9][0][2][1] | Clase=PushButton | Rol='push button' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][9][0][2][1]' | Hijos=0
+
+========================================================================================================================
+Total de objetos únicos: 28
+Panel inspeccionado: 9

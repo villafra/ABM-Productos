@@ -1,0 +1,16 @@
+INFORME STARPOS - PANEL INDIVIDUAL
+Fecha: 2026-10-22 20:45:26
+Índice del panel: 0
+Ruta del panel: ROOT[0][1][0][0][1][1][1][1][0]
+
+OBJETO PRINCIPAL
+========================================================================================================================
+Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][0]'
+
+ÁRBOL COMPLETO DEL PANEL
+========================================================================================================================
+PANEL[0] | Clase=NodoAccesibilidad | Rol='panel' | Nombre='' | Descripción='' | Ruta='ROOT[0][1][0][0][1][1][1][1][0]' | Hijos=0
+
+========================================================================================================================
+Total de objetos únicos: 1
+Panel inspeccionado: 0

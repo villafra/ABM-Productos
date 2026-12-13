@@ -1,0 +1,21 @@
+RESUMEN DE INFORMES STARPOS
+Fecha: 2026-10-22 20:45:26
+Ruta del contenedor: ROOT[0][1][0][0][1][1][1][1]
+Cantidad de hijos directos: 16
+
+Panel 00 | Objetos: 1 | Archivo: Informe_Panel_00.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][0]
+Panel 01 | Objetos: 367 | Archivo: Informe_Panel_01.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][1]
+Panel 02 | Objetos: 170 | Archivo: Informe_Panel_02.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][2]
+Panel 03 | Objetos: 31 | Archivo: Informe_Panel_03.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][3]
+Panel 04 | Objetos: 94 | Archivo: Informe_Panel_04.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][4]
+Panel 05 | Objetos: 29 | Archivo: Informe_Panel_05.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][5]
+Panel 06 | Objetos: 65 | Archivo: Informe_Panel_06.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][6]
+Panel 07 | Objetos: 52 | Archivo: Informe_Panel_07.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][7]
+Panel 08 | Objetos: 28 | Archivo: Informe_Panel_08.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][8]
+Panel 09 | Objetos: 28 | Archivo: Informe_Panel_09.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][9]
+Panel 10 | Objetos: 58 | Archivo: Informe_Panel_10.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][10]
+Panel 11 | Objetos: 1280 | Archivo: Informe_Panel_11.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][11]
+Panel 12 | Objetos: 214 | Archivo: Informe_Panel_12.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][12]
+Panel 13 | Objetos: 211 | Archivo: Informe_Panel_13.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][13]
+Panel 14 | Objetos: 45 | Archivo: Informe_Panel_14.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][14]
+Panel 15 | Objetos: 6 | Archivo: Informe_Panel_15.txt | Ruta: ROOT[0][1][0][0][1][1][1][1][15]
